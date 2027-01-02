@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2027-01-01T02:18:26.984Z",
+  "updatedAt": "2027-01-02T02:19:32.908Z",
   "source": "S&P 500 constituents (GICS) + 腾讯行情",
   "method": "equal-weight",
   "universe": "S&P 500",
